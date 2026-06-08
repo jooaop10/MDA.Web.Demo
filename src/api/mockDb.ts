@@ -583,7 +583,6 @@ export async function executeMockCall(endpoint: string, options: any = {}): Prom
 
       // PATCH status update (donations/{id}/status)
       if (endpoint.endsWith('/status') && method === 'PATCH') {
-        const oldStatus = donations[idx].status
         const newStatus = body.status
         donations[idx].status = newStatus
         if (newStatus === 'Triaged') {
